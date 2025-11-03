@@ -1,0 +1,5 @@
+wallpaper filter=lfs diff=lfs merge=lfs -text
+CharmOSLogo filter=lfs diff=lfs merge=lfs -text
+lockscreen filter=lfs diff=lfs merge=lfs -text
+lockscreen/** filter=lfs diff=lfs merge=lfs -text
+wallpaper/** filter=lfs diff=lfs merge=lfs -text
